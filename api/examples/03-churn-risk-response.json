@@ -1,0 +1,79 @@
+{
+  "success": true,
+  "data": {
+    "summary": {
+      "totalZombieUsers": 6,
+      "totalPremiumUsers": 50,
+      "churnRiskPercentage": 12.0,
+      "avgDaysInactive": 37.5,
+      "highRiskCount": 3,
+      "estimatedRevenueLoss": 71.94
+    },
+    "users": [
+      {
+        "userId": "507f1f77bcf86cd799439020",
+        "name": "Carlos Mendez",
+        "email": "carlos.mendez@email.com",
+        "subscription": {
+          "type": "Premium",
+          "monthlyFee": 11.99,
+          "startDate": "2023-06-15",
+          "nextBillingDate": "2024-12-15"
+        },
+        "activity": {
+          "lastActiveAt": "2024-10-30T15:23:45Z",
+          "daysInactive": 38,
+          "lastSongPlayed": "MONACO",
+          "lastArtist": "Bad Bunny"
+        },
+        "churnScore": {
+          "score": 85,
+          "level": "high",
+          "factors": ["Long inactivity period", "No engagement with recommendations", "Declined playlist invites"]
+        }
+      },
+      {
+        "userId": "507f1f77bcf86cd799439021",
+        "name": "Maria Garcia",
+        "email": "maria.garcia@email.com",
+        "subscription": {
+          "type": "Premium",
+          "monthlyFee": 11.99,
+          "startDate": "2023-04-22",
+          "nextBillingDate": "2024-12-22"
+        },
+        "activity": {
+          "lastActiveAt": "2024-10-25T09:15:32Z",
+          "daysInactive": 43,
+          "lastSongPlayed": "Anti-Hero",
+          "lastArtist": "Taylor Swift"
+        },
+        "churnScore": {
+          "score": 92,
+          "level": "high",
+          "factors": ["Extended inactivity", "Reduced session frequency", "No playlist updates"]
+        }
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "action": "send_reengagement_email",
+      "priority": "high",
+      "userCount": 3,
+      "expectedRetention": 0.35
+    },
+    {
+      "action": "offer_discount",
+      "priority": "medium",
+      "userCount": 3,
+      "expectedRetention": 0.52
+    },
+    {
+      "action": "personalized_playlist",
+      "priority": "medium",
+      "userCount": 6,
+      "expectedRetention": 0.28
+    }
+  ]
+}

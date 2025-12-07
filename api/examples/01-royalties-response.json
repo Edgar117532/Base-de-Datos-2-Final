@@ -1,0 +1,66 @@
+{
+  "success": true,
+  "data": {
+    "period": "30 days",
+    "totalArtists": 5,
+    "totalRoyalties": 15974.65,
+    "generatedAt": "2024-12-07T10:30:00Z",
+    "artists": [
+      {
+        "artistId": "507f1f77bcf86cd799439011",
+        "artistName": "Bad Bunny",
+        "genre": "Reggaeton",
+        "totalSeconds": 2847600,
+        "totalHours": 790.44,
+        "totalStreams": 8543,
+        "estimatedRevenue": 4271.4,
+        "revenuePercentage": 26.7
+      },
+      {
+        "artistId": "507f1f77bcf86cd799439012",
+        "artistName": "Taylor Swift",
+        "genre": "Pop",
+        "totalSeconds": 2156400,
+        "totalHours": 598.99,
+        "totalStreams": 6234,
+        "estimatedRevenue": 3234.6,
+        "revenuePercentage": 20.2
+      },
+      {
+        "artistId": "507f1f77bcf86cd799439013",
+        "artistName": "Drake",
+        "genre": "Hip Hop",
+        "totalSeconds": 1892100,
+        "totalHours": 525.58,
+        "totalStreams": 5421,
+        "estimatedRevenue": 2838.15,
+        "revenuePercentage": 17.8
+      },
+      {
+        "artistId": "507f1f77bcf86cd799439014",
+        "artistName": "The Weeknd",
+        "genre": "R&B",
+        "totalSeconds": 1654800,
+        "totalHours": 459.66,
+        "totalStreams": 4732,
+        "estimatedRevenue": 2482.2,
+        "revenuePercentage": 15.5
+      },
+      {
+        "artistId": "507f1f77bcf86cd799439015",
+        "artistName": "Ed Sheeran",
+        "genre": "Pop",
+        "totalSeconds": 1432200,
+        "totalHours": 397.83,
+        "totalStreams": 4018,
+        "estimatedRevenue": 2148.3,
+        "revenuePercentage": 13.4
+      }
+    ]
+  },
+  "meta": {
+    "page": 1,
+    "perPage": 5,
+    "totalPages": 1
+  }
+}

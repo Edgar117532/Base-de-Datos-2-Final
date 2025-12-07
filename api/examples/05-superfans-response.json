@@ -1,0 +1,80 @@
+{
+  "success": true,
+  "data": {
+    "artist": {
+      "artistId": "507f1f77bcf86cd799439011",
+      "name": "Bad Bunny",
+      "genre": "Reggaeton",
+      "totalFans": 28456
+    },
+    "period": "90 days",
+    "superfans": [
+      {
+        "rank": 1,
+        "user": {
+          "userId": "507f1f77bcf86cd799439030",
+          "name": "Roberto Gómez",
+          "email": "roberto.g@email.com",
+          "age": 23,
+          "country": "Guatemala",
+          "subscriptionType": "Premium",
+          "memberSince": "2022-03-15"
+        },
+        "engagement": {
+          "uniqueSongsPlayed": 87,
+          "totalStreams": 342,
+          "totalHoursListened": 94.5,
+          "avgPlaysPerSong": 3.9,
+          "completionRate": 0.94,
+          "repeatListenRate": 0.76
+        },
+        "behavior": {
+          "favoriteAlbum": "Un Verano Sin Ti",
+          "topSongs": ["WHERE SHE GOES", "MONACO", "PERRO NEGRO"],
+          "playlistsCreated": 3,
+          "sharesCount": 28,
+          "concertTicketsPurchased": 2
+        },
+        "loyaltyScore": 98,
+        "superfanBadges": ["Early Adopter", "Complete Discography", "Concert Goer", "Top 1% Listener"]
+      },
+      {
+        "rank": 2,
+        "user": {
+          "userId": "507f1f77bcf86cd799439031",
+          "name": "Isabella Cruz",
+          "email": "isabella.c@email.com",
+          "age": 27,
+          "country": "Guatemala",
+          "subscriptionType": "Premium",
+          "memberSince": "2021-08-22"
+        },
+        "engagement": {
+          "uniqueSongsPlayed": 76,
+          "totalStreams": 298,
+          "totalHoursListened": 82.3,
+          "avgPlaysPerSong": 3.9,
+          "completionRate": 0.91,
+          "repeatListenRate": 0.72
+        },
+        "behavior": {
+          "favoriteAlbum": "Un Verano Sin Ti",
+          "topSongs": ["TITÍ ME PREGUNTÓ", "MOSCOW MULE", "CALLAITA"],
+          "playlistsCreated": 5,
+          "sharesCount": 42,
+          "concertTicketsPurchased": 1
+        },
+        "loyaltyScore": 95,
+        "superfanBadges": ["Playlist Curator", "Social Sharer", "Top 5% Listener"]
+      }
+    ],
+    "insights": {
+      "avgUniqueSongs": 68.4,
+      "avgStreamsPerUser": 281.2,
+      "avgHoursListened": 77.8,
+      "totalRevenue": 1247.85,
+      "engagement": "exceptional",
+      "retentionRate": 0.98
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "success": true,
+  "data": {
+    "country": "Guatemala",
+    "countryCode": "GT",
+    "period": "7 days",
+    "chartDate": "2024-12-07",
+    "songs": [
+      {
+        "rank": 1,
+        "previousRank": 2,
+        "trend": "up",
+        "weeksOnChart": 4,
+        "song": {
+          "songId": "507f191e810c19729de860ea",
+          "title": "WHERE SHE GOES",
+          "duration": 198
+        },
+        "artist": {
+          "artistId": "507f1f77bcf86cd799439011",
+          "name": "Bad Bunny",
+          "genre": "Reggaeton"
+        },
+        "metrics": {
+          "totalPlays": 15420,
+          "uniqueListeners": 8234,
+          "avgCompletionRate": 0.87,
+          "playlistAdds": 1234,
+          "shares": 456
+        }
+      },
+      {
+        "rank": 2,
+        "previousRank": 1,
+        "trend": "down",
+        "weeksOnChart": 8,
+        "song": {
+          "songId": "507f191e810c19729de860eb",
+          "title": "Cruel Summer",
+          "duration": 178
+        },
+        "artist": {
+          "artistId": "507f1f77bcf86cd799439012",
+          "name": "Taylor Swift",
+          "genre": "Pop"
+        },
+        "metrics": {
+          "totalPlays": 13280,
+          "uniqueListeners": 7892,
+          "avgCompletionRate": 0.92,
+          "playlistAdds": 2134,
+          "shares": 678
+        }
+      },
+      {
+        "rank": 3,
+        "previousRank": 3,
+        "trend": "same",
+        "weeksOnChart": 6,
+        "song": {
+          "songId": "507f191e810c19729de860ec",
+          "title": "Paint The Town Red",
+          "duration": 210
+        },
+        "artist": {
+          "artistId": "507f1f77bcf86cd799439016",
+          "name": "Doja Cat",
+          "genre": "Pop"
+        },
+        "metrics": {
+          "totalPlays": 12150,
+          "uniqueListeners": 7234,
+          "avgCompletionRate": 0.85,
+          "playlistAdds": 1876,
+          "shares": 523
+        }
+      }
+    ]
+  },
+  "meta": {
+    "totalSongs": 10,
+    "lastUpdated": "2024-12-07T06:00:00Z"
+  }
+}

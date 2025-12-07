@@ -1,0 +1,58 @@
+version: '3.8'
+
+services:
+  # MongoDB Database
+  mongodb:
+    image: mongo:7.0
+    container_name: apple_music_mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: applemusic2024
+      MONGO_INITDB_DATABASE: apple_music_analytics
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+      - mongodb_config:/data/configdb
+      - ./scripts:/docker-entrypoint-initdb.d:ro
+    networks:
+      - apple_music_network
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+
+  # Mongo Express - Web UI for MongoDB (optional)
+  mongo-express:
+    image: mongo-express:1.0-20
+    container_name: apple_music_mongo_express
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_ADMINUSERNAME: admin
+      ME_CONFIG_MONGODB_ADMINPASSWORD: applemusic2024
+      ME_CONFIG_MONGODB_URL: mongodb://admin:applemusic2024@mongodb:27017/
+      ME_CONFIG_BASICAUTH_USERNAME: admin
+      ME_CONFIG_BASICAUTH_PASSWORD: admin
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - apple_music_network
+
+volumes:
+  mongodb_data:
+    driver: local
+    name: apple_music_mongodb_data
+  mongodb_config:
+    driver: local
+    name: apple_music_mongodb_config
+
+networks:
+  apple_music_network:
+    driver: bridge
+    name: apple_music_network
